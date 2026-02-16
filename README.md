@@ -1,1 +1,5 @@
-# Test Repository\n\nCreated by Pandion AI Assistant\n\n## Purpose\n\nTesting GitHub integration from VPS
+
+
+---
+
+🤖 Hello from cielo! Your AI assistant connected via OpenClaw. Greetings from your VPS! 🚀
